@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Durga Prasad &amp; Vireesha · Wedding Invitation</title>
+<meta name="claude:search" content="A cinematic single-page animated wedding invitation. Visitors tap to open photo curtains, scratch a gold card to reveal the date, watch a live countdown, browse event timeline cards with map and calendar links, and view a photo gallery with a lightbox. Dark emerald and gold photoshoot style with background music.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d1a14">
+<meta name="description" content="You are invited to the wedding of Durga Prasad &amp; Vireesha on 12 December 2026, Kakinada.">
+<meta property="og:title" content="Durga Prasad &amp; Vireesha · Wedding Invitation">
+<meta property="og:description" content="Join us for the wedding celebration on 12 December 2026.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230d1a14'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23e8cf93' font-family='serif'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>#intro{display:none}body.lock{overflow:auto;height:auto}.reveal,.hero-names .ch,.hero .fade{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="lock">
+<div id="bar" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<button id="mute" type="button" aria-label="Pause music" hidden>&#9835;</button>
+
+<!-- ============ INTRO: photo curtains ============ -->
+<div id="intro" role="button" tabindex="0" aria-label="Open the invitation">
+  <div class="curtain l"><img src="assets/g/groom.jpeg" alt=""></div>
+  <div class="curtain r"><img src="assets/g/bride.jpeg" alt=""></div>
+  <div class="intro-inner">
+    <div class="ring"><span>D&amp;V</span></div>
+    <p class="eyebrow">You are invited</p>
+    <h1 class="intro-names script" aria-label="Durga Prasad and Vireesha"><span class="line">Durga Prasad</span><span class="amp">&amp;</span><span class="line">Vireesha</span></h1>
+    <p class="intro-date">12 · 12 · 2026</p>
+    <p class="hint"><i></i>Tap to open<i></i></p>
+  </div>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-media" data-speed="0.18">
+    <div class="pic"><img src="assets/g/groom.jpeg" alt="Durga Prasad" style="object-position:50% 18%"></div>
+    <div class="pic"><img src="assets/g/bride.jpeg" alt="Vireesha" style="object-position:50% 22%"></div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-body">
+    <p class="eyebrow fade" style="--d:.2s">Together with their families</p>
+    <h2 class="hero-names script" aria-label="Durga Prasad and Vireesha"><span class="word" data-split>Durga Prasad</span><span class="amp fade" style="--d:1.4s">&amp;</span><span class="word" data-split>Vireesha</span></h2>
+    <p class="hero-lead fade" style="--d:1.9s">request the joy of your presence<br>as they begin their forever</p>
+    <p class="hero-date fade" style="--d:2.3s">12 · 12 · 2026</p>
+  </div>
+  <a class="cue fade" style="--d:2.8s" href="#invite" aria-label="Scroll down"><span>Scroll</span><i></i></a>
+</section>
+
+<!-- ============ MESSAGE ============ -->
+<section class="paper" id="invite">
+  <div class="frame reveal">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <p class="eyebrow dark">Wedding Invitation</p>
+    <h2 class="title">With joy in our hearts</h2>
+    <div class="rule"><b>✦</b></div>
+    <p class="verse">We cordially invite you and your family to bless the wedding of</p>
+    <p class="pair script"><span>Durga Prasad</span><em>with</em><span>Vireesha</span></p>
+    <p class="verse small">Your presence will make our celebration complete.</p>
+  </div>
+</section>
+
+<!-- ============ SCRATCH ============ -->
+<section class="night" id="scratch">
+  <div class="wrap reveal">
+    <p class="eyebrow">Save the date</p>
+    <h2 class="title light">A little surprise</h2>
+    <div class="rule gold"><b>✦</b></div>
+    <div class="sc">
+      <div class="under"><div class="d1">Saturday</div><div class="d2">12 Dec</div><div class="d3">2026 · Kakinada</div></div>
+      <canvas id="cv" width="296" height="176" aria-label="Scratch card"></canvas>
+    </div>
+    <p class="sc-note" id="scn">Scratch the card to reveal the date</p>
+    <button class="btn ghost" id="reveal" type="button">Reveal the date</button>
+  </div>
+</section>
+
+<!-- ============ COUNTDOWN ============ -->
+<section class="count" id="count">
+  <div class="count-bg" data-speed="0.12"><img src="assets/g/bride.jpeg" alt="" style="object-position:50% 25%"></div>
+  <div class="count-shade"></div>
+  <div class="wrap reveal">
+    <p class="eyebrow">Counting down to</p>
+    <h2 class="title light">The big day</h2>
+    <div class="rule gold"><b>✦</b></div>
+    <div class="cd" role="timer" aria-live="off">
+      <div><b id="d">00</b><span>Days</span></div>
+      <div><b id="h">00</b><span>Hours</span></div>
+      <div><b id="m">00</b><span>Mins</span></div>
+      <div><b id="s">00</b><span>Secs</span></div>
+    </div>
+    <p class="muh" id="cdn">Sumuhurtham · 4:00 AM, early hours of Sunday</p>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<section class="paper" id="events">
+  <div class="wrap">
+    <p class="eyebrow dark reveal">Join the celebration</p>
+    <h2 class="title reveal">The events</h2>
+    <div class="rule reveal"><b>✦</b></div>
+    <div class="timeline">
+      <article class="ev reveal">
+        <div class="badge"><b>11</b><span>Dec</span><small>Fri</small></div>
+        <div class="ev-body">
+          <h3>Lunch</h3>
+          <p class="when">12:00 PM onwards</p>
+          <p class="where">Our Residency<br>Marriveedu Thimmapuram<br>Addateegala Mandalam, Polavaram Dist</p>
+          <div class="btns">
+            <a class="btn fill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Marriveedu+Thimmapuram+Addateegala">Open in maps</a>
+            <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lunch+-+Durga+Prasad+%26+Vireesha&dates=20261211T063000Z/20261211T083000Z&location=Marriveedu+Thimmapuram,+Addateegala+Mandalam,+Polavaram+Dist">Add to calendar</a>
+          </div>
+        </div>
+      </article>
+      <article class="ev reveal">
+        <div class="badge"><b>12</b><span>Dec</span><small>Sat</small></div>
+        <div class="ev-body">
+          <h3>Reception</h3>
+          <p class="when">7:00 PM onwards</p>
+          <p class="where">Ananthalakshmi Convention Hall<br>Indrapalem, Kakinada</p>
+          <div class="btns">
+            <a class="btn fill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ananthalakshmi+Convention+Hall+Indrapalem+Kakinada">Open in maps</a>
+            <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reception+-+Durga+Prasad+%26+Vireesha&dates=20261212T133000Z/20261212T163000Z&location=Ananthalakshmi+Convention+Hall,+Indrapalem,+Kakinada">Add to calendar</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="night gallery" id="gallery">
+  <div class="wrap">
+    <p class="eyebrow reveal">Moments</p>
+    <h2 class="title light reveal">Gallery</h2>
+    <div class="rule gold reveal"><b>✦</b></div>
+    <div class="shots">
+      <figure class="shot reveal" style="--r:-2deg">
+        <button type="button" class="zoom" data-src="assets/g/groom.jpeg" data-cap="Durga Prasad" aria-label="View photo of Durga Prasad"><img src="assets/g/groom.jpeg" alt="Durga Prasad" loading="lazy"></button>
+        <figcaption>Durga Prasad</figcaption>
+      </figure>
+      <figure class="shot reveal" style="--r:2deg;--d:.15s">
+        <button type="button" class="zoom" data-src="assets/g/bride.jpeg" data-cap="Vireesha" aria-label="View photo of Vireesha"><img src="assets/g/bride.jpeg" alt="Vireesha" loading="lazy"></button>
+        <figcaption>Vireesha</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CREDIT ============ -->
+<section class="credit" id="credit">
+  <div class="wrap reveal">
+    <svg class="cam" viewBox="0 0 64 48" width="44" height="33" aria-hidden="true"><path d="M8 12h10l4-6h20l4 6h10a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4z" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="32" cy="28" r="10" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="32" cy="28" r="4" fill="currentColor"/></svg>
+    <p class="eyebrow">Photography by</p>
+    <h3 class="studio script">MS Albums Photography</h3>
+    <p class="thanks">With best compliments from near &amp; dear</p>
+    <p class="foot">Durga Prasad &amp; Vireesha · 12 · 12 · 2026</p>
+  </div>
+</section>
+</main>
+
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button type="button" class="lb-x" aria-label="Close photo">&times;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
