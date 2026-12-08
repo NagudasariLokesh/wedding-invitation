@@ -88,7 +88,7 @@ function openInvitation() {
   intro.classList.add('open');
   document.body.classList.remove('lock');
   window.scrollTo(0, 0);
-  setTimeout(startShow, reduceMotion ? 0 : 900);
+  setTimeout(startShow, reduceMotion ? 0 : 400);
   setTimeout(() => { intro.classList.add('gone'); intro.setAttribute('aria-hidden', 'true'); intro.tabIndex = -1; }, reduceMotion ? 0 : 1900);
 }
 intro.addEventListener('click', openInvitation);

@@ -47,7 +47,7 @@ section{position:relative}
 #mute.off:after{content:"";position:absolute;left:12px;right:12px;top:50%;height:2px;background:#8a8f80;transform:rotate(-40deg)}
 
 /* ---------- intro (photo curtains) ---------- */
-#intro{position:fixed;inset:0;z-index:100;background:var(--night);cursor:pointer;overflow:hidden;transition:visibility 0s linear 1.9s}
+#intro{position:fixed;inset:0;z-index:100;background:transparent;cursor:pointer;overflow:hidden;transition:visibility 0s linear 1.9s}
 #intro.gone{visibility:hidden}
 #intro:focus{outline:none}
 .curtain{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;transition:transform 1.7s cubic-bezier(.75,0,.2,1)}
@@ -152,7 +152,7 @@ body.go .ch{animation:chin 1s var(--ease) calc(.5s + var(--i)*65ms) forwards}
 .count{padding:96px 0;overflow:hidden;background:var(--night)}
 .count-bg{position:absolute;inset:-12% 0;will-change:transform}
 .count-bg img{width:100%;height:100%;object-fit:cover;animation:kb 22s ease-in-out infinite alternate}
-.count-shade{position:absolute;inset:0;background:linear-gradient(180deg,var(--night),rgba(7,15,11,.7) 18%,rgba(7,15,11,.72) 82%,var(--night))}
+.count-shade{position:absolute;inset:0;background:linear-gradient(180deg,var(--night),rgba(7,15,11,.25) 20%,rgba(7,15,11,.3) 80%,var(--night))}
 .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:0 auto}
 .cd>div{padding:16px 2px 12px;border:1px solid rgba(236,216,164,.4);border-radius:14px;background:rgba(255,255,255,.07);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 14px 30px rgba(0,0,0,.35)}
 .cd b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(26px,9vw,40px);line-height:1.05;color:var(--gold2);font-variant-numeric:tabular-nums}
@@ -197,7 +197,7 @@ body.go .ch{animation:chin 1s var(--ease) calc(.5s + var(--i)*65ms) forwards}
 @keyframes fadein{from{opacity:0}}
 
 /* ---------- credit ---------- */
-.credit{padding:76px 0 64px;background:var(--night2);color:var(--ivory);text-align:center;overflow:hidden}
+.credit{padding:96px 0 80px;background:var(--night2) url(assets/bg/photography.svg) center/cover no-repeat;color:var(--ivory);text-align:center;overflow:hidden}
 .credit:before{content:"";position:absolute;top:0;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,rgba(201,169,106,.4) 0 10px,transparent 10px 22px)}
 .cam{color:var(--gold);margin:0 auto 14px}
 .studio{font-size:clamp(26px,8vw,44px);line-height:1.15;color:var(--gold2);margin:8px 0 18px;text-shadow:0 0 26px rgba(201,169,106,.35)}
@@ -227,3 +227,29 @@ body.go .ch{animation:chin 1s var(--ease) calc(.5s + var(--i)*65ms) forwards}
   .shot.reveal{transform:rotate(var(--r,0deg))!important}
   .grain{display:none}
 }
+
+/* ---------- section backgrounds ---------- */
+.garland{position:absolute;top:0;left:0;right:0;height:110px;z-index:1;pointer-events:none;background:url(assets/bg/garland.svg) repeat-x top center;opacity:.92;filter:drop-shadow(0 6px 6px rgba(60,40,10,.18))}
+#invite{padding-top:130px;overflow:hidden}
+#events{padding-top:130px;overflow:hidden;background:
+  linear-gradient(180deg,rgba(255,253,246,.55),rgba(244,236,217,.7)),
+  url(assets/bg/events.svg) center/cover no-repeat,var(--paper)}
+.mandala{position:absolute;left:50%;top:55%;width:min(780px,170vw);aspect-ratio:1;transform:translate(-50%,-50%);z-index:1;pointer-events:none;background:url(assets/bg/mandala.svg) center/contain no-repeat;opacity:.2;animation:spin 180s linear infinite}
+.credit .wrap{background:radial-gradient(closest-side,rgba(5,11,8,.78),transparent);padding-top:30px;padding-bottom:30px}
+.credit:before{z-index:2}
+@media (prefers-reduced-motion:reduce){.mandala{animation:none!important}}
+
+.host{font-family:var(--serif);font-weight:600;font-size:clamp(20px,5.6vw,24px);color:var(--emerald);margin:2px 0 6px}
+.parents{line-height:1.5}.parents b{font-weight:600;color:var(--emerald)}
+.muh small{display:block;margin-top:4px;font-style:normal;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+
+/* invitation card: compact sizing */
+#invite .frame{max-width:370px;padding:34px 20px 30px}
+#invite .title{font-size:clamp(24px,7vw,30px)}
+#invite .rule{margin:10px auto 14px}
+#invite .host{font-size:clamp(16px,4.4vw,19px);margin:0 0 4px}
+#invite .verse{font-size:clamp(15px,4.2vw,17px);line-height:1.5}
+#invite .pair{font-size:clamp(30px,9vw,38px);margin:12px 0 10px}
+#invite .pair em{font-size:15px}
+#invite .verse.small.parents{font-size:14px;line-height:1.5;margin-top:8px}
+#invite .eyebrow{font-size:10px}
